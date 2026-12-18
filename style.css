@@ -1,0 +1,38 @@
+body{
+    background-image: url("images/Фон.png")
+}
+
+h1{
+    color: red;
+}
+
+h2{
+    color: blue;
+}
+
+h3{
+    color: aquamarine;
+}
+
+.space-btn{
+  width: 520px;                  
+  height: 80px;                  
+  max-width: 90vw;               
+  --bs-btn-font-size: 1.25rem;   
+  --bs-btn-border-radius: 8px;   
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button-zone{
+  position: relative;   
+  height: 70vh;         
+}
+.space-btn{
+  position: absolute;
+  left: 50%;            
+  top: 10%;             
+  transform: translate(-50%, -50%);  
+}
